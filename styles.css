@@ -1,0 +1,29 @@
+body {
+    margin: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-image: url("https://images.unsplash.com/photo-1527596428171-7885b82c91c6?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MzB8fGNvZmZlfGVufDB8fDB8fHww");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+div {  
+    background-color: rgba(0, 0, 0, 0.7);
+    width: 700px;
+    margin: 0 auto;
+    padding: 30px;
+    border-radius: 8px;
+     }
+
+     h1 {
+        color: rgb(198, 193, 104);
+        font-size: 42px;
+    }
+
+    h2 {
+        color: rgb(198,193,104);
+        font-size: 35px;
+        
+    }
